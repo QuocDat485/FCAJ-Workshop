@@ -20,7 +20,7 @@ chapter: false
 
 &emsp; **Major:** Data Engineering
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** AWS102026
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
