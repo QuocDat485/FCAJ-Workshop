@@ -1,57 +1,59 @@
 ---
 title: "Week 12 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-12-21
+weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 12 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Review the knowledge and skills acquired throughout the internship.
+* Evaluate the limitations and potential improvements of the LostLink project after the report and workshop submission.
+* Explore future system enhancement opportunities.
+* Develop a deeper understanding of AI applications in information retrieval and data processing systems.
+* Identify professional development directions in Data Engineering, Cloud Computing, and Artificial Intelligence.
+* Establish a personal learning and skill development plan after the internship.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Review the knowledge and skills acquired throughout the internship. <br> - Reflect on Frontend & Integration responsibilities and contributions to AI & Data Processing in LostLink. <br> - Summarize challenges encountered during AWS service integration. <br> - Identify personal skill gaps and areas requiring improvement. <br> - Establish a list of learning priorities after the internship. | 12/21/2026 | 12/21/2026 | Personal Worklogs <br> LostLink Project Documentation |
+| 3 | - Explore future development opportunities for LostLink. <br> - Propose improvements to user experience and item search capabilities. <br> - Research approaches to expanding image and text datasets. <br> - Explore methods for improving Vector Search quality through Metadata Filtering, Similarity Thresholds, and Contextual Ranking. <br> - Study search evaluation metrics, including Hit@K, MRR, and Latency. | 12/22/2026 | 12/22/2026 | [Amazon S3 Vectors](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors.html) <br> [Amazon Nova](https://docs.aws.amazon.com/nova/latest/userguide/) |
+| 4 | - Research future architectural optimization opportunities for LostLink. <br> - Explore the AWS Well-Architected Framework. <br> - Consider key architectural factors: <br>&emsp; + Security. <br>&emsp; + Reliability. <br>&emsp; + Performance Efficiency. <br>&emsp; + Cost Optimization. <br> - Explore system scalability as user activity and report volume increase. <br> - Research testing, monitoring, and optimization practices for serverless applications. | 12/23/2026 | 12/23/2026 | [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) <br> [AWS Architecture Center](https://aws.amazon.com/architecture/) |
+| 5 | - Explore professional development opportunities combining Data Engineering and Cloud Computing. <br> - Identify technical areas for further study: <br>&emsp; + Data Pipelines and ETL/ELT. <br>&emsp; + Data Lake and Lakehouse Architecture. <br>&emsp; + Distributed Data Processing. <br>&emsp; + Data Orchestration. <br>&emsp; + Embedding and Semantic Search. <br> - Explore AI applications in modern data systems. <br> - Develop a plan for independent research and personal projects. | 12/24/2026 | 12/24/2026 | [AWS Analytics](https://aws.amazon.com/big-data/) <br> [AWS Machine Learning](https://aws.amazon.com/machine-learning/) |
+| 6 | - Finalize the post-internship learning roadmap. <br> - Explore AWS skill development paths and certifications relevant to career objectives. <br> - Establish a plan for improving personal projects and the GitHub portfolio. <br> - Define objectives for improving communication, technical presentation, and teamwork skills. <br> - Reflect on the internship experience and identify future professional development goals. | 12/25/2026 | 12/25/2026 | [AWS Skill Builder](https://skillbuilder.aws/) <br> [AWS Certification](https://aws.amazon.com/certification/) <br> [GitHub Skills](https://skills.github.com/) |
 
-### Week 12 Achievements:
+### Week 12 Expected Outcomes:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Consolidate the knowledge and skills acquired throughout the internship.
 
-* Successfully created and configured an AWS Free Tier account.
+* Identify personal strengths, limitations, and areas requiring further development.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* Establish a list of potential improvements for the LostLink project:
+  * Expand the item dataset.
+  * Improve multimodal search quality.
+  * Enhance Automatic Matching mechanisms.
+  * Improve the user experience.
+  * Increase system scalability and reliability.
+  * Refine system testing and evaluation methods.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Develop a better understanding of AWS application architecture evaluation based on security, performance, reliability, and operational costs.
 
-* Used AWS CLI to perform basic operations such as:
+* Identify further research opportunities in Embedding, Vector Search, and Multimodal AI.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
+* Establish professional development directions in:
+  * Data Engineering.
+  * Cloud Computing.
+  * Data Processing.
+  * Artificial Intelligence.
+  * System Architecture.
 
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Identify the additional knowledge and technical skills required for future career development.
+
+* Establish plans for personal projects, GitHub portfolio development, and relevant AWS certifications.
+
+* Define objectives for improving proactiveness, communication, and professional conduct.
+
+* Establish a foundation for continuous learning, technical research, and career development after completing the First Cloud AI Journey program.

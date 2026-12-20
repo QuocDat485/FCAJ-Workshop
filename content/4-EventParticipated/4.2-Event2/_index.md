@@ -1,126 +1,124 @@
+
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-09-29
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# AWS CLOUD AND AI DAY HANOI 2026 – HO CHI MINH CITY WATCH PARTY
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+## Event Information
 
-### Event Objectives
+- **Event Name:** AWS Cloud and AI Day Hanoi 2026 – Ho Chi Minh City Watch Party.
+- **Date:** September 29, 2026.
+- **Location:** AWS Office, Bitexco Financial Tower, Ho Chi Minh City, Vietnam.
+- **Organizer:** Amazon Web Services (AWS).
+- **Role:** Attendee.
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+## Event Objectives
 
-### Speakers
+The event offered a closer look at how AWS foundation technologies are developed and refined to meet increasingly complex customer requirements. Through presentations streamed from Hanoi to the Ho Chi Minh City Watch Party, I was able to explore engineering challenges that are not always apparent when learning how to use cloud services.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+My learning objectives included:
 
-### Key Highlights
+- Investigate the underlying mechanisms of cloud and serverless computing.
+- Explore performance limitations, workload isolation, and event processing in distributed systems.
+- Understand how enterprises validate software quality as AI accelerates development.
+- Relate the engineering challenges presented at the event to the development and operation of data systems.
 
-#### Identifying the drawbacks of legacy application architecture
+## Featured Speakers
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+| Speaker | Position |
+| --- | --- |
+| Dr. Werner Vogels | Chief Technology Officer, Amazon.com |
+| Eric Yeo | Country General Manager, Malaysia, Vietnam and Indochina, AWS |
+| Mai Le | Director of Product Management, Katalon |
+| Dr. Jens Lottner | Chief Executive Officer, Techcombank |
 
-#### Transitioning to modern application architecture – Microservices
+Among the keynote presentations, I was particularly interested in Dr. Werner Vogels' discussion of infrastructure innovation and Mai Le's perspective on software quality in the age of AI.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+## Key Topics and Activities
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+### Invisible Engineering – Innovation Beneath the Customer Experience
 
-#### Domain-Driven Design (DDD)
+Dr. Werner Vogels introduced Invisible Engineering as a way of describing improvements that take place beneath the surface of cloud services. Customers can provision resources through APIs or management interfaces, but delivering that experience requires AWS to continuously address challenges in performance, security, and resource utilization.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+An important aspect of this approach is the development of independent building blocks. Rather than providing a fixed platform, AWS enables customers to combine components according to their specific requirements. Flexibility at the service level depends substantially on engineering improvements at the infrastructure level.
 
-#### Event-Driven Architecture
+### AWS Nitro and the Cost of Virtualization
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+In traditional virtualization environments, the hypervisor manages virtual machines while also participating in network and storage operations. When several workloads compete for resources, this intermediate layer can become a performance bottleneck and consume computing capacity.
 
-#### Compute Evolution
+AWS Nitro addresses this challenge by shifting many I/O and infrastructure management functions to purpose-built hardware while using a lightweight hypervisor. This reduces overhead, improves performance predictability, and strengthens workload isolation. The example demonstrated that upgrading CPUs or memory may not solve a problem when the actual constraint lies in the underlying architecture.
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+### Firecracker and Lambda Function Initialization
 
-#### Amazon Q Developer
+AWS Lambda allows developers to focus on application logic without directly operating servers. However, offering this flexibility requires infrastructure capable of executing many isolated functions efficiently. Firecracker uses lightweight microVMs to support both workload isolation and effective resource utilization.
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+The presentation also addressed cold starts, which occur when a new execution environment needs to be initialized before processing a request. Capturing initialized state and restoring it when needed, as implemented in Lambda SnapStart for compatible functions, helps reduce initialization latency.
 
-### Key Takeaways
+This discussion gave me a better understanding of the factors involved in selecting Lambda for event-driven data processing tasks, particularly the distinction between startup latency and the execution time of application logic.
 
-#### Design Mindset
+### Event Ordering in Distributed Systems
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+A topic directly related to my specialization was determining the order of events occurring across different computers. Clock differences and communication delays mean that timestamps from separate machines do not always accurately represent the relationships between events.
 
-#### Technical Architecture
+The discussion of Leslie Lamport's logical clocks explained how systems can represent ordering relationships based on interactions between processes. Dr. Vogels also addressed CAP and the challenges of maintaining consistency and availability during network partitions.
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+For streaming data processing, these concepts highlight the importance of distinguishing when an event occurs from when the processing system receives it. This distinction supports the handling of late-arriving events and helps prevent inaccurate aggregation results.
 
-#### Modernization Strategy
+### Katalon and the Software Validation Gap
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+Mai Le's presentation explored a challenge introduced by AI-generated code: development can accelerate faster than a team's ability to verify software quality. This difference creates a validation gap. If left unresolved, faster development can increase defects and shift risks toward customers.
 
-### Applying to Work
+Katalon approaches this problem by connecting information about code changes, requirements, test results, and operational data. AI assists with identifying what needs to be tested, performing tasks, and collecting evidence, while people retain responsibility for release decisions.
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+In the architecture presented, services such as Amazon S3, Amazon RDS, and Amazon ECS support the application platform, while Amazon Bedrock provides access to AI models. Amazon Bedrock AgentCore supports agent execution with controlled tools and permissions. An AI-generated conclusion should be assessed against evidence from actual test execution, such as logs, assertions, and telemetry.
 
-### Event Experience
+### Technical Sessions at the Watch Party
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Alongside the keynote, the Watch Party program included sessions from the Builders x AI track. The published AWS agenda featured agentic AI in software development for the Ho Chi Minh City audience. These topics offered further perspectives on integrating AI tools into engineering workflows, including the need for adequate context, verification, and traceability of tool-generated changes.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+## Knowledge and Experience Gained
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+The event helped me distinguish between using a cloud service and understanding the engineering problems that the service addresses. Lambda, for instance, is not simply an environment for running code: it also involves resource allocation, execution isolation, and startup optimization.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+The knowledge I can apply to Data Engineering includes:
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- Analyzing I/O bottlenecks and workload characteristics before selecting computing resources.
+- Considering initialization overhead and event frequency when designing serverless processing tasks.
+- Distinguishing event time from processing time in streaming architectures.
+- Designing data validation and collecting execution evidence to evaluate pipeline quality.
+- Assessing results using evidence from the system rather than relying exclusively on AI-generated conclusions.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+In the context of Lakehouse projects, Invisible Engineering can be applied to schema validation, data lineage, out-of-order event processing, and pipeline monitoring. Although these components are not directly visible to dashboard users, they influence the accuracy and reliability of the data being delivered.
 
-#### Some event photos
-*Add your event photos here*  
+## Learning from Speakers and Industry Experts
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+What stood out in Dr. Werner Vogels' keynote was how seemingly unavoidable technical limitations became opportunities for architectural innovation. The Nitro and Firecracker examples demonstrated why engineers should understand the root cause of a bottleneck before attempting to improve performance through additional resources or tools.
+
+Katalon's presentation encouraged me to view AI through the lens of quality management. The speed of code generation does not establish software quality on its own. Information about what was implemented, tested, and actually executed provides the foundation for evaluating engineering outcomes responsibly.
+
+## Lessons Learned
+
+The event provided several important lessons:
+
+- Invest in infrastructure components and data quality mechanisms even when they are not directly visible to end users.
+- Begin system optimization by identifying the underlying technical bottleneck.
+- Account for asynchronous communication and event ordering when designing data processing architectures.
+- Strengthen verification and traceability as more engineering tasks become automated.
+- Measure engineering value through system reliability as well as delivered functionality.
+
+The event motivated me to explore the internal mechanisms of AWS services and pay closer attention to quality, observability, and correctness when developing data systems within the First Cloud Journey program.
+
+## Event Photos
+
+![Event 2](../../images/4-EventParticipated/Event2/IMAGE_01.jpg)
+
+*Figure 1. Following the keynote at the Watch Party.*
+
+![Event 2](../../images/4-EventParticipated/Event2/IMAGE_02.jpg)
+
+*Figure 2. Memorable moments at the event.*

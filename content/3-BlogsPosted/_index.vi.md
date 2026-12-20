@@ -1,22 +1,21 @@
 ---
 title: "Các bài blogs đã đăng"
-date: 2024-01-01
+date: 2026-10-01
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}  
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Trong quá trình thực tập tại First Cloud AI Journey (FCAJ), em đã nghiên cứu và chia sẻ kiến thức về thiết kế kiến trúc hệ thống, Data Engineering và các dịch vụ AWS thông qua bài viết trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj).
 
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
+### [Blog 1 - DỮ LIỆU ĐỊA LÝ THAY ĐỔI THEO THỜI GIAN: THIẾT KẾ KIẾN TRÚC QUẢN LÝ ĐỊA GIỚI VÀ VỊ TRÍ TRÊN AWS](3.1-Blog1/)
 
-###  [Blog 1 - SESSION POLICIES TRONG AMAZON EKS POD IDENTITY](3.1-Blog1/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Bài viết đề xuất kiến trúc quản lý dữ liệu địa lý trên AWS nhằm giải quyết những thách thức khi địa giới hành chính, tên địa phương và ranh giới địa lý thay đổi theo thời gian.
 
-###  [Blog 2 - ...](3.2-Blog2/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Giải pháp kết hợp Spatiotemporal Data Modeling, Slowly Changing Dimension Type 2 (SCD Type 2) và Spatial Join để bảo toàn dữ liệu lịch sử, đồng thời hỗ trợ khai thác dữ liệu theo địa giới hiện tại.
 
-###  [Blog 3 - ...](3.3-Blog3/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Kiến trúc sử dụng các dịch vụ Amazon EventBridge, AWS Step Functions, AWS Lambda, AWS Glue, Amazon Location Service, Amazon S3, Amazon Athena và Amazon RDS for PostgreSQL kết hợp Apache Iceberg và PostGIS nhằm tự động hóa quá trình thu thập, xử lý, lưu trữ và khai thác dữ liệu địa lý.
+
+**Ngày đăng:** 14/12/2026.
+
+**Liên kết:** [Xem bài viết trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370543403710618/)

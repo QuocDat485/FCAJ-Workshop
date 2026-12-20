@@ -1,58 +1,59 @@
 ---
 title: "Worklog Tuần 12"
-date: 2024-01-01
-weight: 2
+date: 2026-12-21
+weight: 12
 chapter: false
-pre: " <b> 1.12 </b> "
+pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 ### Mục tiêu tuần 12:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Rà soát những kiến thức và kỹ năng đã tích lũy trong quá trình thực tập.
+* Đánh giá những hạn chế và khả năng mở rộng của dự án LostLink sau giai đoạn nộp báo cáo và Workshop.
+* Nghiên cứu các hướng cải tiến hệ thống trong tương lai.
+* Tìm hiểu sâu hơn về ứng dụng AI trong các hệ thống tìm kiếm và xử lý dữ liệu.
+* Xác định định hướng phát triển chuyên môn trong lĩnh vực Data Engineering, Cloud Computing và AI.
+* Xây dựng kế hoạch học tập và phát triển kỹ năng cá nhân sau kỳ thực tập.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Rà soát kiến thức và kỹ năng đã tích lũy trong quá trình thực tập. <br> - Nhìn nhận lại vai trò Frontend & Integration và phần hỗ trợ AI & Data Processing trong dự án LostLink. <br> - Tổng hợp những khó khăn gặp phải khi tích hợp các dịch vụ AWS. <br> - Xác định những kỹ năng còn hạn chế và cần tiếp tục cải thiện. <br> - Xây dựng danh sách các nội dung ưu tiên nghiên cứu sau kỳ thực tập. | 21/12/2026 | 21/12/2026 | Worklog cá nhân <br> Tài liệu dự án LostLink |
+| 3 | - Nghiên cứu các hướng phát triển tiếp theo của LostLink. <br> - Đề xuất cải thiện trải nghiệm người dùng và khả năng tìm kiếm vật phẩm. <br> - Nghiên cứu mở rộng tập dữ liệu hình ảnh và văn bản. <br> - Tìm hiểu phương pháp cải thiện chất lượng Vector Search thông qua Metadata Filtering, Similarity Threshold và Contextual Ranking. <br> - Nghiên cứu cách đánh giá kết quả tìm kiếm bằng Hit@K, MRR và Latency. | 22/12/2026 | 22/12/2026 | [Amazon S3 Vectors](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors.html) <br> [Amazon Nova](https://docs.aws.amazon.com/nova/latest/userguide/) |
+| 4 | - Nghiên cứu các hướng tối ưu kiến trúc LostLink trong tương lai. <br> - Tìm hiểu AWS Well-Architected Framework. <br> - Xem xét các yếu tố: <br>&emsp; + Security. <br>&emsp; + Reliability. <br>&emsp; + Performance Efficiency. <br>&emsp; + Cost Optimization. <br> - Nghiên cứu khả năng mở rộng hệ thống khi số lượng người dùng và bài đăng tăng lên. <br> - Tìm hiểu phương pháp kiểm thử, giám sát và tối ưu các ứng dụng Serverless. | 23/12/2026 | 23/12/2026 | [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) <br> [AWS Architecture Center](https://aws.amazon.com/architecture/) |
+| 5 | - Nghiên cứu định hướng phát triển chuyên môn kết hợp Data Engineering và Cloud Computing. <br> - Tìm hiểu các nhóm kiến thức cần bổ sung: <br>&emsp; + Data Pipeline và ETL/ELT. <br>&emsp; + Data Lake và Lakehouse Architecture. <br>&emsp; + Distributed Data Processing. <br>&emsp; + Data Orchestration. <br>&emsp; + Embedding và Semantic Search. <br> - Tìm hiểu khả năng ứng dụng AI vào các hệ thống dữ liệu. <br> - Xây dựng kế hoạch nghiên cứu và thực hiện các dự án cá nhân. | 24/12/2026 | 24/12/2026 | [AWS Analytics](https://aws.amazon.com/big-data/) <br> [AWS Machine Learning](https://aws.amazon.com/machine-learning/) |
+| 6 | - Hoàn thiện kế hoạch học tập sau kỳ thực tập. <br> - Tìm hiểu lộ trình phát triển kỹ năng và các chứng chỉ AWS phù hợp với định hướng nghề nghiệp. <br> - Xác định kế hoạch cải thiện GitHub Portfolio và các dự án cá nhân. <br> - Đề ra mục tiêu nâng cao kỹ năng giao tiếp, trình bày giải pháp kỹ thuật và làm việc nhóm. <br> - Tổng kết quá trình thực tập và xác định những mục tiêu phát triển tiếp theo. | 25/12/2026 | 25/12/2026 | [AWS Skill Builder](https://skillbuilder.aws/) <br> [AWS Certification](https://aws.amazon.com/certification/) <br> [GitHub Skills](https://skills.github.com/) |
 
-### Kết quả đạt được tuần 12:
+### Kết quả kỳ vọng tuần 12:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Hệ thống hóa được các kiến thức và kỹ năng đã tích lũy trong kỳ thực tập.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+* Xác định được những điểm mạnh, hạn chế và các nội dung cần tiếp tục hoàn thiện của bản thân.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+* Xây dựng được danh sách các hướng cải tiến tiềm năng cho dự án LostLink:
+  * Mở rộng tập dữ liệu vật phẩm.
+  * Nâng cao chất lượng tìm kiếm đa phương thức.
+  * Cải thiện cơ chế Automatic Matching.
+  * Tối ưu trải nghiệm người dùng.
+  * Nâng cao khả năng mở rộng và độ tin cậy của hệ thống.
+  * Hoàn thiện phương pháp kiểm thử và đánh giá.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+* Hiểu rõ hơn cách đánh giá kiến trúc ứng dụng trên AWS dựa trên các yếu tố bảo mật, hiệu năng, độ tin cậy và chi phí vận hành.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+* Xác định được hướng nghiên cứu chuyên sâu về Embedding, Vector Search và Multimodal AI.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
+* Xây dựng được định hướng phát triển chuyên môn trong các lĩnh vực:
+  * Data Engineering.
+  * Cloud Computing.
+  * Data Processing.
+  * Artificial Intelligence.
+  * System Architecture.
 
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Xác định được những kiến thức và kỹ năng cần bổ sung để phục vụ quá trình phát triển nghề nghiệp.
 
+* Xây dựng kế hoạch phát triển dự án cá nhân, GitHub Portfolio và nghiên cứu các chứng chỉ AWS phù hợp.
 
+* Đề ra mục tiêu cải thiện kỹ năng chủ động, giao tiếp và tác phong chuyên nghiệp.
+
+* Chuẩn bị nền tảng cho quá trình tự học, nghiên cứu công nghệ và phát triển nghề nghiệp sau khi kết thúc chương trình First Cloud AI Journey.
