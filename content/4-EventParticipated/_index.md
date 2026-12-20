@@ -10,7 +10,7 @@ During my participation in the First Cloud AI Journey (FCAJ) program, I had the 
 
 These events provided valuable opportunities to explore AWS technologies and services, learn from industry experts, connect with the technology community, and establish a clearer career direction in Data Engineering, Cloud Computing, and AI.
 
-### [Event 1](4.1-Event1/)
+### [Event 1](4.1-event1/)
 
 &emsp;**Event Name:** Buildrathon Kickoff – Code the Future with CMC Global
 
@@ -28,7 +28,7 @@ These events provided valuable opportunities to explore AWS technologies and ser
 
 ---
 
-### [Event 2](4.2-Event2/)
+### [Event 2](4.2-event2/)
 
 &emsp;**Event Name:** AWS Cloud and AI Day Hanoi 2026 – Ho Chi Minh City Watch Party
 
@@ -43,3 +43,21 @@ These events provided valuable opportunities to explore AWS technologies and ser
 &emsp;**Key Topics:** Invisible Engineering, AWS Nitro, Firecracker, Lambda SnapStart, distributed systems, Agentic AI, and software quality assurance in the age of AI.
 
 &emsp;**Outcomes:** Expanded my knowledge of cloud infrastructure architecture, performance optimization, distributed event processing, data quality management, and system reliability.
+
+---
+
+### [Event 3 – Fireside Chat with Dr. Werner Vogels](4.3-event3/)
+
+&emsp;**Event Name:** Fireside Chat with Dr. Werner Vogels
+
+&emsp;**Date & Time:** 08:30 – 12:00, October 2, 2026
+
+&emsp;**Location:** Bitexco Financial Tower, Ho Chi Minh City, Vietnam
+
+&emsp;**Speaker:** Dr. Werner Vogels – Vice President and Chief Technology Officer, Amazon.com
+
+&emsp;**Role:** Attendee
+
+&emsp;**Key Topics:** Amazon's development journey, Cloud Computing and AI trends, the Renaissance Developer mindset, technological innovation, and scalable system design.
+
+&emsp;**Outcomes:** Developed a greater appreciation of systems thinking, continuous learning, technological adaptability, and the role of engineers in the age of AI.

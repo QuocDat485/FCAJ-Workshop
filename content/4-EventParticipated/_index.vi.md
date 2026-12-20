@@ -10,7 +10,7 @@ Trong quá trình tham gia chương trình First Cloud AI Journey (FCAJ), em đ�
 
 Thông qua các sự kiện, em không chỉ được cập nhật kiến thức về các công nghệ và dịch vụ AWS mà còn có cơ hội học hỏi kinh nghiệm từ các chuyên gia, mở rộng kết nối với cộng đồng công nghệ và định hướng phát triển nghề nghiệp trong lĩnh vực Data Engineering, Cloud Computing và AI.
 
-### [Event 1](4.1-Event1/)
+### [Event 1](4.1-event1/)
 
 &emsp;**Tên sự kiện:** Buildrathon Kickoff – Code the Future with CMC Global
 
@@ -28,7 +28,7 @@ Thông qua các sự kiện, em không chỉ được cập nhật kiến thức
 
 ---
 
-### [Event 2](4.2-Event2/)
+### [Event 2](4.2-event2/)
 
 &emsp;**Tên sự kiện:** AWS Cloud and AI Day Hanoi 2026 – Ho Chi Minh City Watch Party
 
@@ -43,3 +43,21 @@ Thông qua các sự kiện, em không chỉ được cập nhật kiến thức
 &emsp;**Nội dung chính:** Tìm hiểu Invisible Engineering, AWS Nitro, Firecracker, Lambda SnapStart, hệ thống phân tán, Agentic AI và phương pháp đảm bảo chất lượng phần mềm trong thời đại AI.
 
 &emsp;**Kết quả đạt được:** Mở rộng kiến thức về kiến trúc hạ tầng Cloud, tối ưu hiệu năng, xử lý sự kiện phân tán, kiểm soát chất lượng dữ liệu và nâng cao độ tin cậy của hệ thống.
+
+---
+
+### [Event 3 – Fireside Chat with Dr. Werner Vogels](4.3-event3/)
+
+&emsp;**Tên sự kiện:** Fireside Chat with Dr. Werner Vogels
+
+&emsp;**Thời gian:** 08:30 – 12:00, ngày 02/10/2026
+
+&emsp;**Địa điểm:** Bitexco Financial Tower, TP. Hồ Chí Minh
+
+&emsp;**Diễn giả:** Dr. Werner Vogels – Vice President and Chief Technology Officer, Amazon.com
+
+&emsp;**Vai trò:** Người tham dự (Attendee)
+
+&emsp;**Nội dung chính:** Quá trình phát triển của Amazon, xu hướng Cloud Computing và AI, tư duy Renaissance Developer, đổi mới sáng tạo và thiết kế hệ thống có khả năng mở rộng.
+
+&emsp;**Kết quả đạt được:** Nâng cao nhận thức về tư duy hệ thống, tinh thần học hỏi liên tục, khả năng thích nghi với công nghệ mới và vai trò của người kỹ sư trong thời đại AI.
