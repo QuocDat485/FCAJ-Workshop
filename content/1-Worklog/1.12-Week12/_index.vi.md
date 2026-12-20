@@ -10,7 +10,7 @@ pre: " <b> 1.12. </b> "
 ### Mục tiêu tuần 12:
 
 * Rà soát những kiến thức và kỹ năng đã tích lũy trong quá trình thực tập.
-* Đánh giá những hạn chế và khả năng mở rộng của dự án LostLink sau giai đoạn nộp báo cáo và Workshop.
+* Sau khi nộp báo cáo và tài liệu Workshop, đánh giá những hạn chế của LostLink và khả năng mở rộng hệ thống.
 * Nghiên cứu các hướng cải tiến hệ thống trong tương lai.
 * Tìm hiểu sâu hơn về ứng dụng AI trong các hệ thống tìm kiếm và xử lý dữ liệu.
 * Xác định định hướng phát triển chuyên môn trong lĩnh vực Data Engineering, Cloud Computing và AI.
@@ -55,6 +55,6 @@ pre: " <b> 1.12. </b> "
 
 * Xây dựng kế hoạch phát triển dự án cá nhân, GitHub Portfolio và nghiên cứu các chứng chỉ AWS phù hợp.
 
-* Đề ra mục tiêu cải thiện kỹ năng chủ động, giao tiếp và tác phong chuyên nghiệp.
+* Đặt mục tiêu chủ động hơn trong công việc, giao tiếp rõ ràng hơn và rèn luyện tác phong chuyên nghiệp.
 
 * Chuẩn bị nền tảng cho quá trình tự học, nghiên cứu công nghệ và phát triển nghề nghiệp sau khi kết thúc chương trình First Cloud AI Journey.
