@@ -115,10 +115,10 @@ Sự kiện giúp em có thêm động lực nghiên cứu các cơ chế hoạt
 
 ## Hình ảnh minh chứng
 
-![Event 2](../../../images/4-EventParticipated/Event2/IMAGE_01.jpg)
+![Event 2](/images/4-EventParticipated/event_2_1.jpg)
 
 *Hình 1. Theo dõi phiên keynote tại Watch Party.*
 
-![Event 2](../../../images/4-EventParticipated/Event2/IMAGE_02.jpg)
+![Event 2](/images/4-EventParticipated/event_2_2.jpg)
 
 *Hình 2. Hình ảnh lưu niệm tại sự kiện.*

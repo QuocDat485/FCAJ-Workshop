@@ -115,10 +115,10 @@ The event motivated me to explore the internal mechanisms of AWS services and pa
 
 ## Event Photos
 
-![Event 2](../../images/4-EventParticipated/Event2/IMAGE_01.jpg)
+![Event 2](/images/4-EventParticipated/event_2_1.jpg)
 
 *Figure 1. Following the keynote at the Watch Party.*
 
-![Event 2](../../images/4-EventParticipated/Event2/IMAGE_02.jpg)
+![Event 2](/images/4-EventParticipated/event_2_2.jpg)
 
 *Figure 2. Memorable moments at the event.*
