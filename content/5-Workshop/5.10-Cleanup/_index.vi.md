@@ -26,12 +26,6 @@ Thông qua các bài thực hành, bạn đã:
 
 Sau khi hoàn thành workshop, thực hiện các bước dưới đây để giải phóng tài nguyên và hạn chế phát sinh chi phí không cần thiết.
 
-{{% notice warning %}}
-Việc xóa tài nguyên có thể làm mất dữ liệu vĩnh viễn. Hãy sao lưu dữ liệu cần thiết và đảm bảo rằng hệ thống không còn được sử dụng trước khi thực hiện.
-
-Chỉ xóa các tài nguyên thuộc workshop LostLink. Không xóa tài nguyên dùng chung của các thành viên hoặc tài nguyên thuộc những dự án khác.
-{{% /notice %}}
-
 ### 1. Xóa ứng dụng AWS Amplify
 
 - Truy cập AWS Amplify Console.

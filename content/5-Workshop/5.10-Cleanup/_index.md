@@ -26,12 +26,6 @@ Throughout the workshop, you learned how to:
 
 After completing the workshop, follow the steps below to remove unused resources and minimize unnecessary AWS charges.
 
-{{% notice warning %}}
-Deleting resources may permanently remove application data. Back up important data and ensure that the application is no longer required before proceeding.
-
-Only remove resources created specifically for the LostLink workshop. Do not delete shared resources or resources belonging to other projects.
-{{% /notice %}}
-
 ### 1. Delete the AWS Amplify application
 
 - Open the AWS Amplify Console.
