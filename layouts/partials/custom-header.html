@@ -1,0 +1,26 @@
+<style>
+  #body-inner img[src*="/images/3-BlogsPosted/"] {
+    display: block;
+    width: 100%;
+    max-width: 960px;
+    height: auto;
+    margin: 1.25rem auto;
+  }
+  #body-inner img[src*="/images/avatar."],
+  #body-inner img[src*="/images/4-EventParticipated/"] {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(100%, 650px);
+    max-height: 480px;
+    margin: 1rem auto;
+  }
+  #body-inner img[src*="/images/4-EventParticipated/"] {
+    /* Keep the original ratio when the theme sets an inline width. */
+    object-fit: contain;
+  }
+  #body-inner img[src*="/images/avatar."] {
+    max-width: min(100%, 345.6px);
+    max-height: 432px;
+  }
+</style>

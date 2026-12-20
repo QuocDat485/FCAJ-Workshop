@@ -8,7 +8,7 @@ pre: " <b> 3. </b> "
 
 Trong quá trình thực tập tại First Cloud AI Journey (FCAJ), em đã nghiên cứu và chia sẻ kiến thức về thiết kế kiến trúc hệ thống, Data Engineering và các dịch vụ AWS thông qua bài viết trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj).
 
-### [Blog 1 - DỮ LIỆU ĐỊA LÝ THAY ĐỔI THEO THỜI GIAN: THIẾT KẾ KIẾN TRÚC QUẢN LÝ ĐỊA GIỚI VÀ VỊ TRÍ TRÊN AWS](3.1-Blog1/)
+### [Blog 1 - DỮ LIỆU ĐỊA LÝ THAY ĐỔI THEO THỜI GIAN: THIẾT KẾ KIẾN TRÚC QUẢN LÝ ĐỊA GIỚI VÀ VỊ TRÍ TRÊN AWS](blog/)
 
 Bài viết đề xuất kiến trúc quản lý dữ liệu địa lý trên AWS nhằm giải quyết những thách thức khi địa giới hành chính, tên địa phương và ranh giới địa lý thay đổi theo thời gian.
 

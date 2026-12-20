@@ -8,20 +8,17 @@ chapter: false
     
 # Internship Report
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
 ### Student Information:
 &emsp; **Full Name:** Nguyen Quoc Dat
 
-&emsp; **Phone Number:** 0796530805
+&emsp; **Phone Number:** 0796530805 
 
 &emsp; **Email:** dat2005.hcm@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** Ho Chi Minh City University of Technology and Engineering
 
-&emsp; **Major:** Information Technology
+&emsp; **Major:** Data Engineering
 
 &emsp; **Class:** AWS082025
 

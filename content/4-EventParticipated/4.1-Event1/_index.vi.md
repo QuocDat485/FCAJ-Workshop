@@ -105,14 +105,10 @@ Sự kiện giúp em xác định thêm hướng học tập trong chương trì
 
 ### Hình ảnh minh chứng
 
-![Thông tin tham dự sự kiện](/images/4-EventParticipated/event_2_1.jpg?width=25pc)
+![Thông tin tham dự sự kiện](/images/4-EventParticipated/event_1_1.jpg?width=25pc)
 
 *Hình 1. Thông tin xác nhận tham dự sự kiện.*
 
-![Hình ảnh cá nhân tại sự kiện](/images/4-EventParticipated/event_2_2.jpg?width=25pc)
+![Hình ảnh cá nhân tại sự kiện](/images/4-EventParticipated/event_1_2.jpg?width=25pc)
 
 *Hình 2. Hình ảnh cá nhân khi tham dự sự kiện tại văn phòng AWS.*
-
-![Hình ảnh diễn giả tại sự kiện](/images/4-EventParticipated/event_2_3.jpg?width=25pc)
-
-*Hình 3. Buổi chia sẻ trực tiếp tại Fireside Chat with Dr. Werner Vogels.*

@@ -122,3 +122,7 @@ Sự kiện giúp em có thêm động lực nghiên cứu các cơ chế hoạt
 ![Event 2](/images/4-EventParticipated/event_2_2.jpg)
 
 *Hình 2. Hình ảnh lưu niệm tại sự kiện.*
+
+![Event 2](/images/4-EventParticipated/event_2_3.jpg)
+
+*Hình 3. Theo dõi phần chia sẻ của diễn giả về công nghệ và chuyển đổi số tại AWS Cloud and AI Day Hanoi 2026.*

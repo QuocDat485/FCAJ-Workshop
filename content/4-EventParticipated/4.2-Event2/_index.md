@@ -122,3 +122,7 @@ The event motivated me to explore the internal mechanisms of AWS services and pa
 ![Event 2](/images/4-EventParticipated/event_2_2.jpg)
 
 *Figure 2. Memorable moments at the event.*
+
+![Event 2](/images/4-EventParticipated/event_2_3.jpg)
+
+*Figure 3. Following a speaker's presentation on technology and digital transformation at AWS Cloud and AI Day Hanoi 2026.*

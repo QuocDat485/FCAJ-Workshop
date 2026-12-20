@@ -8,7 +8,7 @@ pre: " <b> 3. </b> "
 
 During my internship at First Cloud AI Journey (FCAJ), I explored and shared knowledge about system architecture design, Data Engineering, and AWS services through a technical blog published in the [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) community.
 
-### [Blog 1 - GEOGRAPHICAL DATA CHANGES OVER TIME: DESIGNING AN AWS ARCHITECTURE FOR ADMINISTRATIVE BOUNDARY AND LOCATION MANAGEMENT](3.1-Blog1/)
+### [Blog 1 - GEOGRAPHICAL DATA CHANGES OVER TIME: DESIGNING AN AWS ARCHITECTURE FOR ADMINISTRATIVE BOUNDARY AND LOCATION MANAGEMENT](blog/)
 
 This blog proposes an AWS-based geographical data management architecture to address challenges arising from changes in administrative divisions, location names, and geographical boundaries over time.
 
