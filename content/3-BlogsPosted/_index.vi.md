@@ -1,21 +1,33 @@
 ---
-title: "Các bài blogs đã đăng"
+title: "Các bài blog đã đăng"
 date: 2026-10-01
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Trong quá trình thực tập tại First Cloud AI Journey (FCAJ), em đã nghiên cứu và chia sẻ kiến thức về thiết kế kiến trúc hệ thống, Data Engineering và các dịch vụ AWS thông qua bài viết trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj).
+Trong quá trình thực tập tại First Cloud AI Journey (FCAJ), em đã nghiên cứu và chia sẻ kiến thức về thiết kế kiến trúc hệ thống, Data Engineering và các dịch vụ AWS thông qua ba bài viết trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj).
 
-### [Blog 1 - DỮ LIỆU ĐỊA LÝ THAY ĐỔI THEO THỜI GIAN: THIẾT KẾ KIẾN TRÚC QUẢN LÝ ĐỊA GIỚI VÀ VỊ TRÍ TRÊN AWS](blog/)
+### Blog 1 - Quản lý địa giới và vị trí theo thời gian trên AWS
 
-Bài viết đề xuất kiến trúc quản lý dữ liệu địa lý trên AWS nhằm giải quyết những thách thức khi địa giới hành chính, tên địa phương và ranh giới địa lý thay đổi theo thời gian.
+Bài viết trình bày cách kết hợp SCD Type 2 và phép nối không gian (Spatial Join) để phân tích dữ liệu theo địa giới hiện tại mà vẫn lưu được lịch sử thay đổi.
 
-Giải pháp kết hợp Spatiotemporal Data Modeling, Slowly Changing Dimension Type 2 (SCD Type 2) và Spatial Join để bảo toàn dữ liệu lịch sử, đồng thời hỗ trợ khai thác dữ liệu theo địa giới hiện tại.
+[Xem toàn bài]({{< relref "/3-BlogsPosted/3.1-Blog1" >}})
 
-Kiến trúc sử dụng các dịch vụ Amazon EventBridge, AWS Step Functions, AWS Lambda, AWS Glue, Amazon Location Service, Amazon S3, Amazon Athena và Amazon RDS for PostgreSQL kết hợp Apache Iceberg và PostGIS nhằm tự động hóa quá trình thu thập, xử lý, lưu trữ và khai thác dữ liệu địa lý.
+**Ngày đăng:** 14/12/2026 · [Xem bài trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370543403710618/)
 
-**Ngày đăng:** 14/12/2026.
+### Blog 2 - Xử lý sự kiện đến sai thứ tự với Apache Flink trên AWS
 
-**Liên kết:** [Xem bài viết trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370543403710618/)
+Bài viết giải thích cách Apache Flink dùng thời điểm xảy ra sự kiện (Event Time) và Watermark để xác định khi nào có thể trả kết quả cho từng cửa sổ thời gian.
+
+[Xem toàn bài]({{< relref "/3-BlogsPosted/3.2 -Blog2" >}})
+
+**Ngày đăng:** 14/12/2026 · [Xem bài trên AWS Study Group](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2370537873711171)
+
+### Blog 3 - Vì sao AWS Lambda đôi khi phản hồi chậm? Câu chuyện Cold Start
+
+Qua ví dụ mở quầy bán hàng, bài viết giải thích vì sao lần gọi hàm cần khởi tạo môi trường thực thi mới có thể chậm hơn những lần gọi dùng lại môi trường sẵn có.
+
+[Xem toàn bài]({{< relref "/3-BlogsPosted/3.3 -Blog3" >}})
+
+**Ngày đăng:** 15/12/2026 · [Xem bài trên AWS Study Group](https://www.facebook.com/share/p/1AEvyYcxEB/)

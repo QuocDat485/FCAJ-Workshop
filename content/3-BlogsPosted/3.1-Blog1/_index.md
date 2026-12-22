@@ -1,9 +1,9 @@
 ---
-title: "Blog"
+title: "Blog 1"
 date: 2026-12-14
 weight: 1
 chapter: false
-pre: " <b> 3. </b> "
+pre: " <b> 3.1 </b> "
 ---
 
 # GEOGRAPHICAL DATA CHANGES OVER TIME: DESIGNING AN AWS ARCHITECTURE FOR ADMINISTRATIVE BOUNDARY AND LOCATION MANAGEMENT

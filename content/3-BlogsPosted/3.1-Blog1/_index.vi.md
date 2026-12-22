@@ -1,9 +1,9 @@
 ---
-title: "Blog"
+title: "Blog 1"
 date: 2026-12-14
 weight: 1
 chapter: false
-pre: " <b> 3. </b> "
+pre: " <b> 3.1 </b> "
 ---
 
 # DỮ LIỆU ĐỊA LÝ THAY ĐỔI THEO THỜI GIAN: THIẾT KẾ KIẾN TRÚC QUẢN LÝ ĐỊA GIỚI VÀ VỊ TRÍ TRÊN AWS
