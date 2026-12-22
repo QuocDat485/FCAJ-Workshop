@@ -78,7 +78,7 @@ The proposed architecture consists of three primary AWS services:
 
    Downstream applications should identify each aggregation window and select the latest valid result to avoid processing multiple versions of the same aggregation.
 
-**Amazon Kinesis Data Streams → Amazon Managed Service for Apache Flink → Amazon S3**
+![Processing out-of-order events with Kinesis, Apache Flink and S3](/images/3-BlogsPosted/blog2.jpg)
 
 ## Implementation Considerations
 

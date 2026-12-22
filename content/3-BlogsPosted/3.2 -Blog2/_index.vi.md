@@ -52,7 +52,7 @@ Kiến trúc đề xuất sử dụng ba dịch vụ AWS chính, tương ứng v
 * Lưu trữ những event đến quá muộn để phục vụ kiểm tra và tái xử lý.
 * Cung cấp dữ liệu cho các hệ thống phân tích, báo cáo và Data Lake.
 
-**Amazon Kinesis Data Streams → Amazon Managed Service for Apache Flink → Amazon S3**
+![Kiến trúc xử lý sự kiện đến sai thứ tự với Kinesis, Apache Flink và S3](/images/3-BlogsPosted/blog2.jpg)
 
 *Hình 1. Kiến trúc xử lý dữ liệu đến không đúng thứ tự với Apache Flink trên AWS.*
 
