@@ -10,11 +10,13 @@ pre: " <b> 3.3. </b> "
 
 **Published:** December 15, 2026
 
+## Overview
+
 You’ve just finished building a lost-and-found website for your school. You click “View Latest Posts.” The page hesitates for a moment before the list appears. You hit refresh, and this time the results come back so fast you start wondering whether you really did click that button the first time. Same posts about missing wallets and keys. You haven’t changed a single line of code. So where did those extra few hundred milliseconds go?
 
 One possibility is that the first request hit a cold start. What makes this quirk of AWS Lambda so interesting is that to understand it, we have to look at what happens before the very first line of request-handling code runs.
 
-## 1. What’s the difference between a cold start and a warm start?
+## What’s the difference between a cold start and a warm start?
 
 Imagine stopping at the coffee stand outside the school gates at 6 a.m. and ordering a *bạc xỉu*, a Vietnamese iced coffee with plenty of milk. The owner takes your order, switches on the machine, grabs a cup and gets her equipment ready. Only then does she start making your drink. You get to wait through the entire morning setup routine. Five minutes later, a classmate stops by, orders exactly the same thing and gets their drink much faster. Same recipe, same person behind the counter. You just happened to arrive at opening time.
 
@@ -22,7 +24,7 @@ Lambda has its own version of “opening up shop.” When you deploy a function 
 
 Once Lambda finishes processing a request, it may keep the environment around. If the next request arrives while that environment is still available and idle, the libraries are already loaded, the objects it initialized can be reused and the handler can get straight to work. That’s a warm start. The handler still runs a fresh query for the latest posts. What gets reused is the coffee stand. You still get a *bạc xỉu* made just for you, with no risk of being handed the last customer’s leftovers.
 
-## 2. The Lambda lifecycle and the curious case of opening up shop at rush hour
+## The Lambda lifecycle and the curious case of opening up shop at rush hour
 
 Here’s where things get a little counterintuitive. Your very first visit to the website could get a warm start because someone else was there a moment ago. And even if you’ve been browsing all morning, you could still hit a cold start. Say someone posts about a wallet they found in the library and shares the link in the school group. Dozens of people click at once. The existing environments are still busy handling earlier requests, so Lambda has to create more to handle the new arrivals. It turns out you might have to open another coffee counter right in the middle of the rush simply because one counter can’t keep up.
 
@@ -36,7 +38,7 @@ If you’ve seen a diagram of the Lambda lifecycle, you’ll recognize three pha
 
 * Finally, Shutdown is when Lambda retires the environment. AWS doesn’t guarantee that an environment will stay warm for a fixed amount of time. So “Yesterday I waited ten minutes, tried again and it was still fast” tells you exactly what happened yesterday.
 
-## 3. Measuring cold starts with CloudWatch Logs
+## Measuring cold starts with CloudWatch Logs
 
 **So how do you tell whether Lambda was busy opening up shop or your database query was just taking a leisurely stroll?**
 
@@ -46,7 +48,7 @@ Let’s put some numbers to it. Suppose the first invocation shows an Init Durat
 
 These numbers are hypothetical, of course. To find out how long users actually wait, also measure the time from the moment they click the button until the list appears. CloudWatch tells you what happened on the Lambda side. The person in front of the screen also has to wait for the network, API Gateway and the browser to render the results. Collect measurements across many requests, both during quiet periods and at peak times. If p50 is 100 ms, about half of all requests finish in 100 ms or less. If p95 reaches 800 ms, the site may still feel fast to most users while some experience noticeably longer waits. Compare those slower requests with their Init Duration values to decide whether to tackle cold starts or take another look at the query.
 
-## 4. Three ways to reduce the impact of cold starts
+## Three ways to reduce the impact of cold starts
 
 * **Optimize your code and initialization**
 
@@ -62,13 +64,13 @@ When your API needs predictable response times at a particular time of day, AWS 
 
 Another option is **Lambda SnapStart**. When you publish a function version with this feature enabled, Lambda runs initialization and saves the resulting state as a snapshot. When it needs a new environment, Lambda can restore it from that snapshot. If you’ve ever played a game with a ten-minute tutorial, you’ll appreciate the joy of having a save point right after the NPC finishes teaching you how to… walk. Restoring an environment still takes time, but it can significantly reduce the amount of work Lambda has to repeat. SnapStart supports only certain runtimes and configurations, so check whether your function is eligible and measure the difference in your own application.
 
-## 5. Is it worth eliminating cold starts at all costs?
+## Is it worth eliminating cold starts at all costs?
 
 By now, the million-dollar question is whether you should do everything you can to get rid of cold starts. On a lost-and-found website, someone who clicks “View Latest Posts” is staring at the screen waiting for an answer. If those extra few hundred milliseconds keep cropping up at peak times, they may be worth tackling. Meanwhile, if a user has already published a post and the system is generating a thumbnail in the background, the same delay might go completely unnoticed. And for a nightly ETL job that spends a few minutes compiling reports, the person in charge may only care whether all the numbers are there when they open their laptop the next morning.
 
 So before you spend extra money keeping Lambda ready to go, start with a very down-to-earth question. Who’s waiting for the result, and how long can they afford to wait? If a student is standing at the campus security office trying to pull up a post to check whether a wallet someone just found is theirs, those few hundred milliseconds deserve a closer look. But if the 2 a.m. report still finishes on time, let Lambda take its time opening up shop. The whole school is asleep at that hour. Your project budget deserves a good night’s sleep too.
 
-## References and hands-on guides
+## References
 
 * [The Lambda execution environment lifecycle](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html)
 * [Viewing Lambda logs in CloudWatch](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-view.html)
@@ -77,7 +79,8 @@ So before you spend extra money keeping Lambda ready to go, start with a very do
 * [How SnapStart works and its limitations](https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html)
 * [AWS Lambda pricing](https://aws.amazon.com/lambda/pricing/)
 
-## Post on Facebook
+## Original post
 
-* https://www.facebook.com/share/p/1AEvyYcxEB/
-![alt text](facebook-blog.png)
+[Read on AWS Study Group](https://www.facebook.com/share/p/1AEvyYcxEB/)
+
+![Post on AWS Study Group](facebook-blog.png)

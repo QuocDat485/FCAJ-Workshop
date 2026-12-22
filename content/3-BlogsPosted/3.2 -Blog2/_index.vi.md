@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# XỬ LÝ CÁC DỮ LIỆU TRONG HỆ THỐNG STREAMING VỚI APACHE FLINK TRÊN AWS
+# Xử lý các dữ liệu trong hệ thống streaming với Apache Flink trên AWS
 
 **Ngày đăng:** 14/12/2026
 
@@ -52,7 +52,7 @@ Kiến trúc đề xuất sử dụng ba dịch vụ AWS chính, tương ứng v
 * Lưu trữ những event đến quá muộn để phục vụ kiểm tra và tái xử lý.
 * Cung cấp dữ liệu cho các hệ thống phân tích, báo cáo và Data Lake.
 
-![AWS Streaming Architecture](/images/3-BlogPosted/aws-flink-streaming-architecture.jpg)
+**Amazon Kinesis Data Streams → Amazon Managed Service for Apache Flink → Amazon S3**
 
 *Hình 1. Kiến trúc xử lý dữ liệu đến không đúng thứ tự với Apache Flink trên AWS.*
 
@@ -105,14 +105,12 @@ Kiến trúc này có thể được áp dụng trong nhiều lĩnh vực như I
 
 ## Tài liệu tham khảo
 
-1. [Amazon Kinesis Data Streams Documentation](https://docs.aws.amazon.com/streams/latest/dev/introduction.html)
-
-2. [Amazon Managed Service for Apache Flink Documentation](https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html)
-
-3. [Apache Flink - Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/)
+* [Amazon Kinesis Data Streams Documentation](https://docs.aws.amazon.com/streams/latest/dev/introduction.html)
+* [Amazon Managed Service for Apache Flink Documentation](https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html)
+* [Apache Flink - Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/)
 
 ## Bài viết gốc
 
-https://www.facebook.com/groups/660548818043427/?multi_permalinks=2370537873711171
+[Xem bài trên AWS Study Group](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2370537873711171)
 
 **Tags:** #AWS #ApacheFlink #AmazonKinesis #AmazonS3 #StreamingProcessing #RealTimeAnalytics #FCAJ #AWSStudyGroup

@@ -6,9 +6,9 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
-# HANDLING OUT-OF-ORDER EVENTS IN STREAMING SYSTEMS WITH APACHE FLINK ON AWS
+# Handling out-of-order events in streaming systems with Apache Flink on AWS
 
-**Published Date:** December 14, 2026
+**Published:** December 14, 2026
 
 ## Overview
 
@@ -55,21 +55,21 @@ The proposed architecture consists of three primary AWS services:
 
 ## Data Processing Workflow
 
-1. **Data Ingestion**
+### Step 1: Data Ingestion
 
    Data producers continuously send events containing event timestamps to Amazon Kinesis Data Streams.
 
-2. **Event-Time Processing**
+### Step 2: Event-Time Processing
 
    Apache Flink consumes streaming records, extracts event timestamps, generates watermarks, and assigns events to appropriate time windows.
 
-3. **Late Event Handling**
+### Step 3: Late Event Handling
 
    When a window produces its initial aggregation result, events arriving within the allowed lateness period can update the window and generate corrected results.
 
    Events arriving beyond the configured period are redirected through a side output stream.
 
-4. **Data Storage**
+### Step 4: Data Storage
 
    Apache Flink writes the processing results to Amazon S3 through two separate outputs:
 
@@ -78,7 +78,7 @@ The proposed architecture consists of three primary AWS services:
 
    Downstream applications should identify each aggregation window and select the latest valid result to avoid processing multiple versions of the same aggregation.
 
-![AWS Streaming Architecture](/images/3-BlogPosted/aws-flink-streaming-architecture.jpg)
+**Amazon Kinesis Data Streams → Amazon Managed Service for Apache Flink → Amazon S3**
 
 ## Implementation Considerations
 
@@ -98,14 +98,12 @@ This architecture can be applied to IoT systems, application monitoring, user be
 
 ## References
 
-1. [Amazon Kinesis Data Streams Documentation](https://docs.aws.amazon.com/streams/latest/dev/introduction.html)
+* [Amazon Kinesis Data Streams Documentation](https://docs.aws.amazon.com/streams/latest/dev/introduction.html)
+* [Amazon Managed Service for Apache Flink Documentation](https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html)
+* [Apache Flink - Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/)
 
-2. [Amazon Managed Service for Apache Flink Documentation](https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html)
+## Original post
 
-3. [Apache Flink - Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/)
-
-## Original Blog Post
-
-https://www.facebook.com/groups/660548818043427/?multi_permalinks=2370537873711171
+[Read on AWS Study Group](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2370537873711171)
 
 **Tags:** #AWS #ApacheFlink #AmazonKinesis #AmazonS3 #StreamingProcessing #RealTimeAnalytics #FCAJ #AWSStudyGroup

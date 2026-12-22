@@ -10,11 +10,13 @@ pre: " <b> 3.3. </b> "
 
 **Ngày đăng:** 15/12/2026
 
+## Tổng quan
+
 Bạn vừa làm xong website tìm đồ thất lạc cho trường. Bấm “Xem tin mới nhất”, trang web khựng một nhịp rồi mới hiện danh sách. Bấm tải lại, lần này kết quả về nhanh đến mức bạn bắt đầu nghi ngờ cú click đầu tiên của mình. Vẫn mấy bài đăng tìm ví, tìm chìa khóa ấy. Code cũng chưa sửa dòng nào. Vậy mấy trăm mili giây ban nãy đã đi đâu?
 
 Một khả năng là lần gọi đầu gặp Cold Start. Đây là hiện tượng khá thú vị của AWS Lambda, vì muốn hiểu nó, mình phải nhìn vào quãng thời gian trước cả khi dòng code xử lý yêu cầu đầu tiên được chạy.
 
-## 1. Cold Start và Warm Start khác nhau thế nào?
+## Cold Start và Warm Start khác nhau thế nào?
 
 Hãy tưởng tượng bạn ghé quầy cà phê trước cổng trường lúc 6 giờ sáng và gọi một ly bạc xỉu. Chị chủ nhận đơn, bật máy, lấy ly, chuẩn bị dụng cụ rồi mới bắt đầu pha. Bạn đứng chờ trọn combo “khai trương ngày mới”. Năm phút sau, đứa bạn cùng lớp ghé qua, gọi đúng món ấy mà nhận nước nhanh hơn hẳn. Hai ly cùng công thức, cùng người pha. Chỉ có bạn là đến đúng giờ mở quầy.
 
@@ -22,11 +24,11 @@ Lambda cũng có một khâu “mở quầy” như vậy. Khi bạn triển kha
 
 Xử lý xong một yêu cầu, Lambda có thể giữ lại môi trường để dùng tiếp. Nếu yêu cầu sau đến khi môi trường đó còn sẵn và đang rảnh, các thư viện đã được nạp, các đối tượng đã khởi tạo vẫn có thể dùng lại, còn handler có thể bắt tay ngay vào việc. Đó là Warm Start. Danh sách bài đăng vẫn được truy vấn theo yêu cầu mới. Thứ được dùng lại ở đây là “cái quầy”, nên bạn vẫn nhận được ly bạc xỉu pha cho mình, chứ không phải ly còn dư của khách trước.
 
-## 2. Vòng đời của Lambda và chuyện “mở quầy” giữa giờ cao điểm
+## Vòng đời của Lambda và chuyện “mở quầy” giữa giờ cao điểm
 
 Từ đó mới có một chuyện hơi ngược trực giác. Bạn lần đầu mở website vẫn có thể gặp Warm Start nhờ một người khác vừa truy cập trước mình. Ngược lại, dù đã mở web cả buổi, bạn vẫn có thể gặp Cold Start. Chẳng hạn, ai đó vừa đăng tin nhặt được một chiếc ví ở thư viện rồi chia sẻ đường dẫn vào nhóm trường. Mấy chục người cùng bấm xem. Những môi trường có sẵn còn đang xử lý các yêu cầu trước, nên Lambda phải tạo thêm môi trường để đón lượt truy cập mới. Hóa ra quầy cà phê có thể phải “mở quầy” ngay giữa giờ đông khách, đơn giản vì một quầy pha không xuể.
 
-![sơ đồ vòng đời của Lambda](cold-start-blog.png )
+![sơ đồ vòng đời của Lambda](cold-start-blog.png)
 
 Nếu từng nhìn sơ đồ vòng đời của Lambda, bạn sẽ gặp ba cái tên là **Init, Invoke và Shutdown**. 
 
@@ -36,7 +38,7 @@ Nếu từng nhìn sơ đồ vòng đời của Lambda, bạn sẽ gặp ba cái
 
 * Cuối cùng là Shutdown, khi Lambda kết thúc môi trường đó. AWS không cam kết giữ môi trường “ấm” trong một khoảng thời gian cố định, nên chuyện “hôm qua mình đợi mười phút, gọi lại vẫn nhanh” chỉ kể được câu chuyện của hôm qua.
 
-## 3. Đo Cold Start bằng CloudWatch Logs
+## Đo Cold Start bằng CloudWatch Logs
 
 **Thế làm sao biết lần này Lambda thật sự bận mở quầy, hay thủ phạm là câu truy vấn dữ liệu đang thong thả tận hưởng cuộc sống?**
 
@@ -46,7 +48,7 @@ Lấy một ví dụ minh họa cho dễ hình dung. Lượt gọi đầu ghi nh
 
 Dĩ nhiên, đó là số liệu giả định. Muốn biết người dùng thật sự chờ bao lâu, hãy đo thêm từ lúc họ bấm nút đến lúc danh sách xuất hiện. CloudWatch cho bạn biết chuyện gì diễn ra bên phía Lambda, còn người ngồi trước màn hình phải chờ cả đường truyền, API Gateway và trình duyệt hiển thị kết quả. Hãy thu thập nhiều lượt gọi, nhất là cả lúc vắng lẫn lúc đông. Nếu p50 là 100 ms, khoảng một nửa số yêu cầu hoàn thành trong 100 ms hoặc nhanh hơn. Nếu p95 lên đến 800 ms, phần lớn người dùng vẫn thấy web khá nhanh, nhưng một nhóm sẽ gặp những lần chờ lâu hơn đáng kể. Đối chiếu các lượt chậm ấy với Init Duration sẽ giúp bạn biết có đáng đi tối ưu Cold Start hay nên quay về xem lại truy vấn.
 
-## 4. Ba cách giảm ảnh hưởng của Cold Start
+## Ba cách giảm ảnh hưởng của Cold Start
 
 * **Tối ưu mã nguồn và phần khởi tạo**
 
@@ -62,13 +64,13 @@ Khi API cần phản hồi ổn định vào một khung giờ cụ thể, AWS c
 
 Một lựa chọn khác là **Lambda SnapStart**. Khi bạn xuất bản một phiên bản hàm có bật tính năng này, Lambda thực hiện phần khởi tạo rồi lưu lại trạng thái đã chuẩn bị dưới dạng snapshot. Lúc cần môi trường mới, Lambda có thể khôi phục từ trạng thái đó. Nếu từng chơi game có phần hướng dẫn dài mười phút, bạn sẽ hiểu ngay niềm vui của việc có điểm lưu ngay sau đoạn NPC dạy cách… đi bộ. Khôi phục vẫn cần thời gian, nhưng có thể giảm đáng kể phần việc phải làm lại. SnapStart chỉ hỗ trợ một số runtime và cấu hình nhất định, nên hãy kiểm tra hàm của mình có phù hợp rồi đo lại trên chính ứng dụng đang chạy.
 
-## 5. Có cần loại bỏ Cold Start bằng mọi giá?
+## Có cần loại bỏ Cold Start bằng mọi giá?
 
 Đến đây, câu hỏi đáng tiền nhất có lẽ là liệu có cần làm mọi cách để xóa sổ Cold Start hay không. Với website tìm đồ thất lạc, người đang bấm “Xem tin mới nhất” phải nhìn màn hình và đợi, nên vài trăm mili giây lặp lại ở giờ cao điểm có thể đáng để tối ưu. Trong khi đó, nếu người dùng đã đăng tin thành công và hệ thống đang tạo ảnh thu nhỏ ở phía sau, cùng khoảng trễ ấy có thể chẳng làm ai bận tâm. Còn với một tác vụ ETL chạy vài phút mỗi đêm để tổng hợp báo cáo, điều người phụ trách quan tâm có khi chỉ là sáng mai mở máy đã thấy số liệu đầy đủ chưa.
 
 Vậy nên, trước khi quyết định chi thêm tiền để Lambda luôn sẵn sàng, hãy bắt đầu bằng một câu hỏi rất đời thường. Ai đang chờ kết quả, và họ có thể chờ bao lâu? Nếu sinh viên đang đứng trước phòng bảo vệ, cần mở ngay bài đăng để đối chiếu chiếc ví vừa tìm được, vài trăm mili giây ấy đáng để xem kỹ. Còn nếu báo cáo chạy lúc hai giờ sáng vẫn hoàn thành đúng hạn, cứ cho Lambda thong thả mở quầy. Giờ đó cả trường còn đang ngủ, ngân sách đồ án cũng xứng đáng được ngủ ngon.
 
-## Tài liệu tham khảo và hướng dẫn thực hành
+## Tài liệu tham khảo
 
 * [Vòng đời môi trường thực thi Lambda](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html)
 * [Xem log của hàm Lambda trong CloudWatch](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs-view.html)
@@ -77,7 +79,8 @@ Vậy nên, trước khi quyết định chi thêm tiền để Lambda luôn s�
 * [Cách hoạt động và giới hạn của SnapStart](https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html)
 * [AWS Lambda pricing](https://aws.amazon.com/lambda/pricing/)
 
-## Bài viết trên Facebook
+## Bài viết gốc
 
-* https://www.facebook.com/share/p/1AEvyYcxEB/
-![alt text](facebook-blog.png)
+[Xem bài trên AWS Study Group](https://www.facebook.com/share/p/1AEvyYcxEB/)
+
+![Bài đăng trên AWS Study Group](facebook-blog.png)

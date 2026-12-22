@@ -3,10 +3,14 @@ title: "Blog 1"
 date: 2026-12-14
 weight: 1
 chapter: false
-pre: " <b> 3.1 </b> "
+pre: " <b> 3.1. </b> "
 ---
 
-# DỮ LIỆU ĐỊA LÝ THAY ĐỔI THEO THỜI GIAN: THIẾT KẾ KIẾN TRÚC QUẢN LÝ ĐỊA GIỚI VÀ VỊ TRÍ TRÊN AWS
+# Dữ liệu địa lý thay đổi theo thời gian: Thiết kế kiến trúc quản lý địa giới và vị trí trên AWS
+
+**Ngày đăng:** 14/12/2026
+
+## Tổng quan
 
 Trong các hệ thống thương mại điện tử, logistics, du lịch và phân tích thị trường, dữ liệu địa lý đóng vai trò quan trọng trong việc xác định vị trí, phân loại khu vực và phân tích dữ liệu theo không gian.
 
@@ -14,7 +18,7 @@ Tuy nhiên, các đơn vị hành chính, tên địa phương và ranh giới �
 
 Bài viết đề xuất kiến trúc quản lý dữ liệu địa lý trên AWS, kết hợp xử lý dữ liệu không gian và quản lý lịch sử thay đổi nhằm đảm bảo tính nhất quán của dữ liệu.
 
-### Các điểm chính cần nắm:
+## Các điểm chính cần nắm
 
 * **Spatiotemporal Data Modeling:** Kết hợp thông tin không gian và thời gian để quản lý vị trí, địa giới và các phiên bản dữ liệu địa lý.
 
@@ -34,7 +38,7 @@ Bài viết đề xuất kiến trúc quản lý dữ liệu địa lý trên AW
 
 * **Amazon RDS for PostgreSQL kết hợp PostGIS:** Lưu trữ, lập chỉ mục và phục vụ các truy vấn không gian của ứng dụng.
 
-### Luồng xử lý của hệ thống:
+## Luồng xử lý của hệ thống
 
 * Thu thập và phát hiện các thay đổi của dữ liệu địa lý.
 * Chuẩn hóa và bổ sung thông tin địa điểm.
@@ -48,15 +52,7 @@ Kiến trúc này đặc biệt hữu ích đối với các hệ thống cần 
 
 Ngoài ra, việc áp dụng Incremental Processing, Spatial Indexing, Selective Enrichment và Partition Pruning giúp tối ưu hiệu năng xử lý và chi phí vận hành trên AWS.
 
-### Hình ảnh bài viết
-
-![Bài viết về quản lý dữ liệu địa lý trên AWS](/images/3-BlogsPosted/Blog.jpg)
-
-### Liên kết bài viết
-
-[Bài viết được đăng tải trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370543403710618/)
-
-### Tài liệu tham khảo
+## Tài liệu tham khảo
 
 * [Nghị quyết số 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh](https://vanban.chinhphu.vn/default.aspx?classid=1&docid=213930&orggroupid=1&pageid=27160)
 * [Implement Slowly Changing Dimensions Type 2 using Apache Iceberg](https://aws.amazon.com/blogs/big-data/implement-historical-record-lookup-and-slowly-changing-dimensions-type-2-using-apache-iceberg/)
@@ -66,3 +62,8 @@ Ngoài ra, việc áp dụng Incremental Processing, Spatial Indexing, Selective
 * [Managing Spatial Data with PostGIS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.PostGIS.html)
 * [Querying Geospatial Data in Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/querying-geospatial-data.html)
 
+## Bài viết gốc
+
+[Xem bài trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370543403710618/)
+
+![Bài đăng trên AWS Study Group](/images/3-BlogsPosted/Blog.jpg)
