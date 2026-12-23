@@ -113,4 +113,4 @@ Kiến trúc này có thể được áp dụng trong nhiều lĩnh vực như I
 
 [Xem bài trên AWS Study Group](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2370537873711171)
 
-**Tags:** #AWS #ApacheFlink #AmazonKinesis #AmazonS3 #StreamingProcessing #RealTimeAnalytics #FCAJ #AWSStudyGroup
+![Bài đăng trên AWS Study Group](/images/3-BlogsPosted/Blog2_MinhChung.jpg)
